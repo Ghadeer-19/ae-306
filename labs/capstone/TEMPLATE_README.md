@@ -21,9 +21,9 @@ It runs from a clean clone with no keys and no downloads beyond the packages.
 
 | Table | Rows |
 |---|---|
-| fact (order line) | |
-| dimensions | |
-| monthly margin | |
+| fact (order line) |17665 |
+| dimensions | 350 |
+| monthly margin |3 |
 
 | Test | Result |
 |---|---|
