@@ -26,10 +26,6 @@ It runs from a clean clone with no keys and no downloads beyond the packages.
 | monthly margin |3 |
 
 | Test | Result |
-|---|---|
-| | |
-| Test | Result |
-|---|---|
 | contract.price_versions_unique | PASS |
 | contract.batch_not_empty | PASS |
 | contract.price_id_present | PASS |
